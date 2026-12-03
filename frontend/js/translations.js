@@ -33,7 +33,7 @@ window.translations = {
     "Sringeri Sharada Peetham Digital Library & Resources": "ಶೃಂಗೇರಿ ಶಾರದಾ ಪೀಠದ ಡಿಜಿಟಲ್ ಗ್ರಂಥಾಲಯ ಮತ್ತು ಸಂಪನ್ಮೂಲಗಳು",
 
     // Home / Index Hero & Sections Content
-    "Shankara Tattva Prasara Abhiyana": "ಶಂಕರ ತತ್ವ ಪ್ರಸಾರ ಅಭಿಯಾನ",
+    "Shankara Tattva Prasara Abhiyana": "ಶಾಂಕರ ತತ್ತ್ವ ಪ್ರಸಾರ ಅಭಿಯಾನ",
     "Major Upcoming Event": "ಮುಖ್ಯ ಮುಂಬರುವ ಕಾರ್ಯಕ್ರಮ",
     "Weekly Satsang & Advaita Vedanta Discourse": "ಸಾಪ್ತಾಹಿಕ ಸತ್ಸಂಗ ಮತ್ತು ಅದ್ವೈತ ವೇದಾಂತ ಪ್ರವಚನ",
     "Date:": "ದಿನಾಂಕ:",
@@ -43,7 +43,7 @@ window.translations = {
     "A devotional assembly focusing on Advaita Vedanta philosophy teachings, congregational bhajans recitation, and prasad distribution. Open to all volunteers.": "ಅದ್ವೈತ ವೇದಾಂತ ತತ್ವ ಬೋಧನೆ, ಸಾಮೂಹಿಕ ಭಜನೆ ಮತ್ತು ಪ್ರಸಾದ ವಿನಿಯೋಗ ಒಳಗೊಂಡ ಭಕ್ತಿ ಸಭೆ. ಎಲ್ಲಾ ಸ್ವಯಂಸೇವಕರಿಗೆ ಮುಕ್ತವಾಗಿದೆ.",
     "STPA Emblem": "ಎಸ್.ಟಿ.ಪಿ.ಎ ಲಾಂಛನ",
     "STPA Logo": "ಎಸ್.ಟಿ.ಪಿ.ಎ ಲಾಂಛನ",
-    "&copy; 2026 Shankara Tattva Prasara Abhiyana. All rights reserved.": "© ೨೦೨೬ ಶಂಕರ ತತ್ವ ಪ್ರಸಾರ ಅಭಿಯಾನ. ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.",
+    "&copy; 2026 Shankara Tattva Prasara Abhiyana. All rights reserved.": "© ೨೦೨೬ ಶಾಂಕರ ತತ್ತ್ವ ಪ್ರಸಾರ ಅಭಿಯಾನ. ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.",
 
     // Home Gallery & Uploader
     "Event Gallery": "ಕಾರ್ಯಕ್ರಮದ ಗ್ಯಾಲರಿ",
@@ -87,7 +87,7 @@ window.translations = {
     "Sign In": "ಲಾಗಿನ್ ಮಾಡಿ",
 
     // About Us Content
-    "Shaankara Tattva Prasaara Abhiyaanam": "ಶಾಂಕರ ತತ್ವ ಪ್ರಸಾರ ಅಭಿಯಾನ",
+    "Shaankara Tattva Prasaara Abhiyaanam": "ಶಾಂಕರ ತತ್ತ್ವ ಪ್ರಸಾರ ಅಭಿಯಾನ",
     "Shaankara Tattva Prasaara Abhiyaanam is a dedicated initiative launched by the revered Sringeri Sri Sharada Peetham. Our primary mission is to preserve, study, and disseminate the profound life, teachings, and philosophy of Jagadguru Sri Adi Shankaracharya to modern society.": "ಶಾಂಕರ ತತ್ವ ಪ್ರಸಾರ ಅಭಿಯಾನವು ಪೂಜ್ಯ ಶೃಂಗೇರಿ ಶ್ರೀ ಶಾರದಾ ಪೀಠವು ಪ್ರಾರಂಭಿಸಿದ ಒಂದು ವಿಶೇಷ ಉಪಕ್ರಮವಾಗಿದೆ. ಜಗದ್ಗುರು ಶ್ರೀ ಆದಿ ಶಂಕರಾಚಾರ್ಯರ ಭವ್ಯ ಜೀವನ, ಬೋಧನೆಗಳು ಮತ್ತು ತತ್ವಜ್ಞಾನವನ್ನು ಆಧುನಿಕ ಸಮಾಜಕ್ಕೆ ಸಂರಕ್ಷಿಸುವುದು, ಅಧ್ಯಯನ ಮಾಡುವುದು ಮತ್ತು ಪ್ರಸಾರ ಮಾಡುವುದು ನಮ್ಮ ಪ್ರಮುಖ ಉದ್ದೇಶವಾಗಿದೆ.",
     "With the divine blessings of Jagadguru Shankaracharya Sri Sri Bharati Tirtha Mahaswamiji, the Abhiyaanam was auspiciously launched in November 2009 on the occasion of Gita Jayanti.": "ಜಗದ್ಗುರು ಶಂಕರಾಚಾರ್ಯ ಶ್ರೀ ಶ್ರೀ ಭಾರತಿ ತೀರ್ಥ ಮಹಾಸ್ವಾಮಿಗಳವರ ದಿವ್ಯ ಆಶೀರ್ವಾದದೊಂದಿಗೆ, ಗೀತಾ ಜಯಂತಿಯ ಸಂದರ್ಭದಲ್ಲಿ ನವೆಂಬರ್ ೨೦೦೯ ರಲ್ಲಿ ಈ ಅಭಿಯಾನವನ್ನು ಮಂಗಳಕರವಾಗಿ ಪ್ರಾರಂಭಿಸಲಾಯಿತು.",
     "Today, the initiative continues to flourish and expand its reach across the state. In 2024, Jagadguru Shankaracharya Sri Sri Vidhushekhara Bharati Swamiji appointed Sri Thejashankara Somayaji as the current State Co-ordinator, ensuring the continuous growth and dedicated execution of our mission.": "ಇಂದು, ಈ ಉಪಕ್ರಮವು ರಾಜ್ಯದಾದ್ಯಂತ ತನ್ನ ವ್ಯಾಪ್ತಿಯನ್ನು ವಿಸ್ತರಿಸುತ್ತಾ ಅಭಿವೃದ್ಧಿ ಹೊಂದುತ್ತಿದೆ. ೨೦೨೪ ರಲ್ಲಿ, ಜಗದ್ಗುರು ಶಂಕರಾಚಾರ್ಯ ಶ್ರೀ ಶ್ರೀ ವಿಧುಶೇಖರ ಭಾರತಿ ಸ್ವಾಮಿಗಳವರು ಶ್ರೀ ತೇಜಶಂಕರ ಸೋಮಯಾಜಿ ಅವರನ್ನು ಪ್ರಸ್ತುತ ರಾಜ್ಯ ಸಂಯೋಜಕರನ್ನಾಗಿ ನೇಮಿಸಿದರು, ಇದು ನಮ್ಮ ಉದ್ದೇಶದ ನಿರಂತರ ಬೆಳವಣಿಗೆ ಮತ್ತು ಸಮರ್ಪಿತ ಅನುಷ್ಠಾನವನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ.",
@@ -165,7 +165,7 @@ window.translations = {
     "By:": "ರಚಿಸಿದವರು:",
 
     // Additional Global / Hero / Portal Keys
-    "Shaankara Tattva Prasara Abhiyana": "ಶಾಂಕರ ತತ್ವ ಪ್ರಸಾರ ಅಭಿಯಾನ",
+    "Shaankara Tattva Prasara Abhiyana": "ಶಾಂಕರ ತತ್ತ್ವ ಪ್ರಸಾರ ಅಭಿಯಾನ",
     "Promoting Advaita Vedanta philosophy teachings, congregational satsangs, regional coordination, and community spiritual development.": "ಅದ್ವೈತ ವೇದಾಂತ ತತ್ವ ಬೋಧನೆ, ಸಾಮೂಹಿಕ ಸತ್ಸಂಗ, ಪ್ರಾದೇಶಿಕ ಸಮನ್ವಯ ಮತ್ತು ಸಮುದಾಯದ ಆಧ್ಯಾತ್ಮಿಕ ಅಭಿವೃದ್ಧಿಯನ್ನು ಉತ್ತೇಜಿಸುವುದು.",
     "Access your coordinator dashboard to manage events, attendance, and local units.": "ಕಾರ್ಯಕ್ರಮಗಳು, ಹಾಜರಾತಿ ಮತ್ತು ಸ್ಥಳೀಯ ಘಟಕಗಳನ್ನು ನಿರ್ವಹಿಸಲು ನಿಮ್ಮ ಸಂಯೋಜಕರ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಪ್ರವೇಶಿಸಿ.",
     "Download Android Mobile App (Release APK)": "📱 ಆಂಡ್ರಾಯ್ಡ್ ಮೊಬೈಲ್ ಆ್ಯಪ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ (APK)",
@@ -183,7 +183,7 @@ window.translations = {
     "Tier 2 — Coordinator": "ಹಂತ ೨ — ಸಂಯೋಜಕರು",
     "SSTPA Portal": "ಎಸ್.ಎಸ್.ಟಿ.ಪಿ.ಎ ಪೋರ್ಟಲ್",
     "SSTPA Portal v2.0.0 © 2026": "ಎಸ್.ಎಸ್.ಟಿ.ಪಿ.ಎ ಪೋರ್ಟಲ್ v೨.೦.೦ © ೨೦೨೬",
-    "&copy; 2026 Shaankara Tattva Prasara Abhiyana. All rights reserved.": "© ೨೦೨೬ ಶಾಂಕರ ತತ್ವ ಪ್ರಸಾರ ಅಭಿಯಾನ. ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.",
+    "&copy; 2026 Shaankara Tattva Prasara Abhiyana. All rights reserved.": "© ೨೦೨೬ ಶಾಂಕರ ತತ್ತ್ವ ಪ್ರಸಾರ ಅಭಿಯಾನ. ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.",
     "Language": "ಭಾಷೆ",
 
     // Notice Builder

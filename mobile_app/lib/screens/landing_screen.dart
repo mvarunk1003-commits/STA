@@ -300,6 +300,17 @@ class _LandingScreenState extends State<LandingScreen> {
               letterSpacing: -0.3,
             ),
           ),
+          const SizedBox(height: 4),
+          const Text(
+            'ಶಾಂಕರ ತತ್ತ್ವ ಪ್ರಸಾರ ಅಭಿಯಾನ',
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              fontSize: 15,
+              fontWeight: FontWeight.w700,
+              color: AppTheme.secondary,
+              letterSpacing: 0.3,
+            ),
+          ),
           const SizedBox(height: 8),
           const Text(
             'Promoting Advaita Vedanta philosophy teachings, congregational satsangs, regional coordination, and community spiritual development.',
