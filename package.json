@@ -1,0 +1,17 @@
+{
+  "name": "sstpa-portal",
+  "version": "1.0.0",
+  "description": "Shaankara Tattva Prasara Abhiyana (SSTPA) — Organization Management Web Portal, API & Flutter Mobile App",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix backend start",
+    "dev": "npm --prefix backend run dev",
+    "test": "npm --prefix backend test",
+    "tunnel": "npm --prefix backend run tunnel",
+    "build:mobile": "node scripts/build-mobile-release.js",
+    "release:mobile": "node scripts/build-mobile-release.js",
+    "clean:uploads": "node scripts/clean-orphaned-uploads.js",
+    "clean:mobile": "npm --prefix backend run clean:mobile",
+    "clean": "npm run clean:uploads && npm run clean:mobile"
+  }
+}
