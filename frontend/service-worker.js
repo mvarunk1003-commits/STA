@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sstpa-pwa-v6';
+const CACHE_NAME = 'sstpa-pwa-v7';
 
 const PRECACHE_ASSETS = [
   './',

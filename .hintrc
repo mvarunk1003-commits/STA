@@ -20,7 +20,16 @@
       {
         "ignore": [
           "scrollbar-width",
-          "scrollbar-color"
+          "scrollbar-color",
+          "scrollbar-width: thin"
+        ]
+      }
+    ],
+    "compat-api/html": [
+      "default",
+      {
+        "ignore": [
+          "meta[name=theme-color]"
         ]
       }
     ]

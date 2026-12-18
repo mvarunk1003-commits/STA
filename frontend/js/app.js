@@ -404,8 +404,13 @@ async function renderHeader() {
 
   headerPlaceholder.innerHTML = `
     <div class="header-title">
-      <h1 id="page-title">${document.title}</h1>
-      <p id="page-subtitle">Welcome back, ${name}!${stateSubtitleText}</p>
+      <div style="display:flex; align-items:center; gap:12px;">
+        <button type="button" class="mobile-sidebar-toggle" aria-label="Open navigation sidebar" onclick="toggleMobileSidebar()">☰</button>
+        <div>
+          <h1 id="page-title">${document.title}</h1>
+          <p id="page-subtitle">Welcome back, ${name}!${stateSubtitleText}</p>
+        </div>
+      </div>
     </div>
     <div class="header-user">
       ${tierBadge}
@@ -528,6 +533,38 @@ function closeModal(modalId) {
 }
 
 // ==========================================
+// MOBILE NAVIGATION & SIDEBAR HELPERS
+// ==========================================
+
+function toggleMobileNav(btn) {
+  const nav = btn ? btn.closest('.landing-nav') : document.querySelector('.landing-nav');
+  if (!nav) return;
+  const links = nav.querySelector('.nav-links');
+  if (!links) return;
+  const isOpen = links.classList.toggle('mobile-open');
+  if (btn) {
+    btn.classList.toggle('open', isOpen);
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  }
+}
+
+function toggleMobileSidebar() {
+  const sidebar = document.getElementById('sidebar-placeholder');
+  if (!sidebar) return;
+  const isOpen = sidebar.classList.toggle('open');
+
+  let backdrop = document.getElementById('sidebar-backdrop');
+  if (!backdrop) {
+    backdrop = document.createElement('div');
+    backdrop.id = 'sidebar-backdrop';
+    backdrop.className = 'sidebar-backdrop';
+    backdrop.onclick = () => toggleMobileSidebar();
+    document.body.appendChild(backdrop);
+  }
+  backdrop.classList.toggle('open', isOpen);
+}
+
+// ==========================================
 // PUBLIC NAV (guest view)
 // ==========================================
 
@@ -545,6 +582,9 @@ function renderPublicNav() {
         <img src="images/logo.png" class="nav-logo-img" alt="SSTPA Logo">
         <span class="nav-logo-text">SSTPA</span>
       </a>
+      <button type="button" class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileNav(this)">
+        <span></span><span></span><span></span>
+      </button>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
@@ -737,7 +777,7 @@ function initFloatingInstallButton() {
   floatBtn.className = 'pwa-install-btn';
   floatBtn.onclick = window.installPWA;
   floatBtn.style.cssText = `
-    position: fixed; bottom: 24px; right: 24px; z-index: 9999;
+    position: fixed; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); right: 18px; z-index: 999;
     display: inline-flex; align-items: center; gap: 8px;
     background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
     color: #ffffff; border: none; padding: 10px 18px; border-radius: 30px;
